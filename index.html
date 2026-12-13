@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bezond Hied Private Limited</title>
+<meta name="description" content="Bezond Hied Private Limited, Prayagraj: a healthcare company that holds the medical licences, builds the chemist and doctor network and powers MedSetu across Uttar Pradesh.">
+<meta name="claude:search" content="Bilingual Hindi and English company website for Bezond Hied Private Limited, a healthcare company in Prayagraj, Uttar Pradesh. Visitors read what the company does (medical licences, medicine distribution to chemists, doctor and pharmacy network, health awareness), its flagship MedSetu platform, where it works, how to partner, and its registered company details. Deep green design with a leaf-and-cross logo.">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#0d3b33;--deep:#082a24;--em:#14876f;--em2:#e4f3ee;--saff:#e9a23b;--ink:#13261f;--mut:#5a6d66;--line:#dde8e3;--bg:#ffffff;--soft:#f3f8f6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Plus Jakarta Sans","Noto Sans Devanagari",system-ui,sans-serif;overflow-x:clip}
+html[lang=hi] body{font-family:"Noto Sans Devanagari","Plus Jakarta Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,"Noto Serif Devanagari",Georgia,serif;line-height:1.15;margin:0 0 .5em;letter-spacing:-.01em;text-wrap:balance}
+html[lang=hi] h1,html[lang=hi] h2,html[lang=hi] h3{font-family:"Noto Serif Devanagari",Fraunces,serif;line-height:1.35}
+p{margin:0 0 1em;text-wrap:pretty}
+a{color:inherit}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;font-size:16px;cursor:pointer;font-family:inherit}
+.btn.pri{background:var(--saff);color:var(--deep)}
+.btn.pri:hover{background:#f2b456}
+.btn.ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.08)}
+.btn.dark{background:var(--forest);color:#fff}
+.btn.line{border-color:var(--forest);color:var(--forest)}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--em);margin-bottom:12px}
+html[lang=hi] .eyebrow{letter-spacing:0;text-transform:none;font-size:14px}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hb{display:flex;align-items:center;gap:20px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.brand img{width:38px;height:38px}
+.brand b{font-family:Fraunces,serif;font-size:21px;font-weight:700;color:var(--forest);line-height:1}
+.brand small{display:block;font-size:11px;color:var(--mut);font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin-top:3px}
+nav.main{display:flex;gap:22px}
+nav.main a{text-decoration:none;font-weight:600;font-size:15px;color:var(--mut)}
+nav.main a:hover{color:var(--forest)}
+.lang{border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:7px 12px;font:600 15px "Noto Sans Devanagari","Plus Jakarta Sans",sans-serif;color:var(--forest);cursor:pointer}
+@media(max-width:900px){nav.main{display:none}}
+
+/* hero */
+.hero{background:radial-gradient(120% 90% at 85% 10%,#145a4c 0%,var(--forest) 45%,var(--deep) 100%);color:#fff;padding:80px 0 88px;position:relative;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero .eyebrow{color:var(--saff)}
+.hero h1{font-size:clamp(38px,5.4vw,62px);font-weight:600}
+.hero p.lead{font-size:19px;color:#d5e8e1;max-width:36em}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.pillars{display:grid;gap:14px}
+.pill{display:flex;gap:16px;align-items:flex-start;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:18px 20px}
+.pill .n{flex:none;width:40px;height:40px;border-radius:12px;background:var(--saff);color:var(--deep);display:grid;place-items:center;font-weight:800}
+.pill b{display:block;font-size:17px}
+.pill span{font-size:14.5px;color:#c4ddd5}
+.hero svg.leaf{position:absolute;right:-120px;bottom:-200px;width:420px;opacity:.05;pointer-events:none}
+@media(max-width:900px){.hero .w{grid-template-columns:1fr;gap:36px}.hero{padding:56px 0 64px}}
+
+/* sections */
+section{padding:88px 0}
+section.soft{background:var(--soft)}
+.head{max-width:720px;margin-bottom:40px}
+.about h2,.where h2{font-size:clamp(30px,3.8vw,44px);font-weight:600}
+.head h2{font-size:clamp(30px,3.8vw,44px);font-weight:600}
+.head p{color:var(--mut);font-size:18px}
+
+.about{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fact{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+.fact b{display:block;font-family:Fraunces,serif;font-size:38px;color:var(--forest);line-height:1.1}
+.fact span{color:var(--mut);font-size:14.5px}
+.note{font-size:13px;color:var(--mut)}
+@media(max-width:900px){.about{grid-template-columns:1fr;gap:32px}}
+
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 1px 2px rgba(13,59,51,.04)}
+.card .ic{width:48px;height:48px;border-radius:14px;background:var(--em2);color:var(--em);display:grid;place-items:center;margin-bottom:16px}
+.card h3{font-size:21px}
+.card p{color:var(--mut);font-size:15.5px;margin:0}
+@media(max-width:1000px){.cards{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.cards{grid-template-columns:1fr}}
+
+.flag{background:var(--forest);color:#fff}
+.flag .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.flag .eyebrow{color:var(--saff)}
+.flag h2{font-size:clamp(30px,3.8vw,44px);font-weight:600}
+.flag p{color:#cfe3dc}
+.ms{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.ms img{width:68px;height:auto}
+.ms b{font-family:"Plus Jakarta Sans",sans-serif;font-size:30px;font-weight:800;letter-spacing:-.02em}
+.ms b i{font-style:normal;color:#5fe0cb}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 26px}
+.chip{border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600}
+.roles{display:grid;gap:14px}
+.role{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:20px 22px}
+.role small{color:var(--saff);font-weight:700;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase}
+html[lang=hi] .role small{letter-spacing:0;font-size:13.5px}
+.role b{display:block;font-size:19px;margin:2px 0 4px}
+.role span{color:#c4ddd5;font-size:15px}
+@media(max-width:900px){.flag .grid{grid-template-columns:1fr;gap:32px}}
+
+.where{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+.dist{display:flex;flex-wrap:wrap;gap:10px}
+.dist span{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 16px;font-weight:600}
+.dist span.hq{background:var(--forest);color:#fff;border-color:var(--forest)}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.steps li{display:grid;grid-template-columns:96px 1fr;gap:12px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.steps li b{color:var(--em)}
+@media(max-width:900px){.where{grid-template-columns:1fr}}
+
+.join{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.join .card{display:flex;flex-direction:column}
+.join .card p{flex:1;margin-bottom:20px}
+.join .card .btn{align-self:flex-start;min-height:44px;font-size:15px}
+@media(max-width:900px){.join{grid-template-columns:1fr}}
+
+.co{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:start}
+table.det{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+table.det th,table.det td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--line);vertical-align:top;font-size:15.5px}
+table.det th{width:36%;color:var(--mut);font-weight:600}
+table.det tr:last-child th,table.det tr:last-child td{border-bottom:0}
+.contact{background:var(--em2);border-radius:20px;padding:28px}
+.contact h3{font-size:24px}
+.contact p{margin:0 0 14px}
+.contact a{color:var(--forest);font-weight:700}
+@media(max-width:900px){.co{grid-template-columns:1fr}}
+@media(max-width:600px){table.det th,table.det td{display:block;width:100%;border:0;padding:4px 18px}table.det th{padding-top:14px}table.det td{padding-bottom:14px;border-bottom:1px solid var(--line)}}
+
+footer{background:var(--deep);color:#c4ddd5;padding:48px 0 32px;font-size:15px}
+footer .fg{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;margin-bottom:28px}
+footer .brand b{color:#fff}
+footer .brand img{border-radius:12px;box-shadow:0 0 0 2px rgba(255,255,255,.25)}
+footer .brand small{color:#8fb3a7}
+footer nav{display:flex;gap:20px;flex-wrap:wrap}
+footer nav a{text-decoration:none}
+footer nav a:hover{color:#fff}
+footer .legal{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-size:13px;color:#8fb3a7}
+:focus-visible{outline:3px solid var(--saff);outline-offset:2px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="w hb">
+    <a class="brand" href="#top" aria-label="Bezond Hied home"><img src="assets/logo.svg" alt=""><span><b>Bezond Hied</b><small>Private Limited</small></span></a>
+    <nav class="main" aria-label="Main">
+      <a href="#about" data-hi="परिचय">About</a>
+      <a href="#work" data-hi="हमारा काम">What we do</a>
+      <a href="#medsetu">MedSetu</a>
+      <a href="#where" data-hi="कार्यक्षेत्र">Where we work</a>
+      <a href="#partner" data-hi="साझेदारी">Partner with us</a>
+      <a href="#company" data-hi="संपर्क">Contact</a>
+    </nav>
+    <button class="lang" id="lang" type="button">हिंदी</button>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="w">
+    <div>
+      <span class="eyebrow" data-hi="प्रयागराज, उत्तर प्रदेश · 2020 से">Prayagraj, Uttar Pradesh · since 2020</span>
+      <h1 data-hi="भरोसेमंद स्वास्थ्य सेवा, हर घर के और क़रीब">Trusted healthcare, closer to every home</h1>
+      <p class="lead" data-hi="Bezond Hied Private Limited प्रयागराज की एक स्वास्थ्य कंपनी है। हमारे पास दवा लाइसेंस हैं, हम केमिस्ट और डॉक्टरों का नेटवर्क बनाते हैं, और MedSetu के ज़रिए उत्तर प्रदेश के शहरों और गाँवों तक असली दवाइयाँ पहुँचाते हैं।">Bezond Hied Private Limited is a healthcare company from Prayagraj. We hold the medical licences, build the network of chemists and doctors, and bring genuine medicines to the towns and villages of Uttar Pradesh through MedSetu.</p>
+      <div class="acts">
+        <a class="btn pri" href="medsetu/" data-hi="MedSetu देखें">Visit MedSetu</a>
+        <a class="btn ghost" href="#partner" data-hi="हमारे साथ जुड़ें">Partner with us</a>
+      </div>
+    </div>
+    <div class="pillars">
+      <div class="pill"><div class="n">1</div><div><b data-hi="लाइसेंस और अनुपालन">Licensed and compliant</b><span data-hi="हर पर्चे वाली दवा पंजीकृत फ़ार्मासिस्ट की जाँच के बाद।">Every prescription medicine checked by a registered pharmacist.</span></div></div>
+      <div class="pill"><div class="n">2</div><div><b data-hi="स्थानीय नेटवर्क">Locally connected</b><span data-hi="आपके पास के केमिस्ट और डॉक्टर, एक भरोसेमंद नेटवर्क में।">Neighbourhood chemists and doctors, joined in one trusted network.</span></div></div>
+      <div class="pill"><div class="n">3</div><div><b data-hi="तकनीक से संचालित">Powered by technology</b><span data-hi="Horizon के साथ बना MedSetu प्लेटफ़ॉर्म, हिंदी और अंग्रेज़ी में।">The MedSetu platform, built with Horizon, in Hindi and English.</span></div></div>
+    </div>
+  </div>
+  <svg class="leaf" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4c-14 12-22 24-22 34a22 22 0 0 0 44 0C54 28 46 16 32 4z" fill="#fff"/></svg>
+</div>
+
+<section id="about">
+  <div class="w about">
+    <div>
+      <span class="eyebrow" data-hi="हमारा परिचय">Who we are</span>
+      <h2 data-hi="छोटे शहरों और गाँवों के लिए बनी स्वास्थ्य कंपनी">A healthcare company built for small towns and villages</h2>
+      <p data-hi="बड़े शहरों में दवा और डॉक्टर आसानी से मिल जाते हैं। उत्तर प्रदेश के छोटे शहरों और गाँवों में अक्सर ऐसा नहीं होता। Bezond Hied इसी कमी को दूर करने के लिए बनी है।">In big cities, medicines and doctors are easy to find. In the smaller towns and villages of Uttar Pradesh, they often are not. Bezond Hied exists to close that gap.</p>
+      <p data-hi="कंपनी 27 जनवरी 2020 को कंपनी अधिनियम, 2013 के तहत निगमित हुई और इसका पंजीकृत कार्यालय प्रयागराज में है। हम उन्हीं ज़िलों से शुरू कर रहे हैं जिन्हें हम सबसे अच्छी तरह जानते हैं, और हर नया क्षेत्र तभी जोड़ते हैं जब पिछला क्षेत्र मज़बूती से चल रहा हो।">The company was incorporated on 27 January 2020 under the Companies Act, 2013, with its registered office in Prayagraj. We start in the districts we know best, and add each new area only once the last one is running well.</p>
+    </div>
+    <div>
+      <div class="facts">
+        <div class="fact"><b>2020</b><span data-hi="निगमन, प्रयागराज">Incorporated, Prayagraj</span></div>
+        <div class="fact"><b>7</b><span data-hi="पहले साल में ज़िले">Districts in the first year</span></div>
+        <div class="fact"><b>350</b><span data-hi="पिकअप पॉइंट वाले गाँव (लक्ष्य)">Villages with pickup points (target)</span></div>
+        <div class="fact"><b>2</b><span data-hi="भाषाएँ: हिंदी और अंग्रेज़ी">Languages: Hindi and English</span></div>
+      </div>
+      <p class="note" style="margin-top:12px" data-hi="ज़िले और गाँवों के आँकड़े MedSetu व्यवसाय योजना के पहले साल के लक्ष्य हैं।">District and village figures are first-year targets from the MedSetu business plan.</p>
+    </div>
+  </div>
+</section>
+
+<section id="work" class="soft">
+  <div class="w">
+    <div class="head">
+      <span class="eyebrow" data-hi="हमारा काम">What we do</span>
+      <h2 data-hi="लाइसेंस से लेकर आपके दरवाज़े तक">From licence to your doorstep</h2>
+      <p data-hi="चार काम, जो मिलकर भरोसेमंद स्वास्थ्य सेवा को गाँव तक पहुँचाते हैं।">Four pieces of work that together bring trusted healthcare all the way to the village.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3 data-hi="लाइसेंस और अनुपालन">Licensing and compliance</h3>
+        <p data-hi="MedSetu जिन दवा लाइसेंसों के तहत चलता है, वे हमारे पास हैं। हर पर्चे वाली दवा पंजीकृत फ़ार्मासिस्ट मान्य पर्चे की जाँच के बाद ही देता है।">We hold the drug licences under which MedSetu operates. Every prescription medicine is dispensed by a registered pharmacist against a valid prescription.</p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div>
+        <h3 data-hi="दवा वितरण">Medicine distribution</h3>
+        <p data-hi="शहरों और गाँवों के साझेदार केमिस्टों को असली दवाइयों की नियमित सप्लाई, भरोसेमंद स्टॉक और उधार की सुविधा के साथ।">Regular supply of genuine medicines to partner chemists in towns and villages, with dependable stock and credit.</p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M12 7.5v4M10.5 13 6.5 16M13.5 13l4 3"/><circle cx="12" cy="12.5" r="1"/></svg></div>
+        <h3 data-hi="डॉक्टर और फ़ार्मेसी नेटवर्क">Doctor and pharmacy network</h3>
+        <p data-hi="हम स्थानीय केमिस्टों को MedSetu पिकअप पॉइंट बनाते हैं और डॉक्टरों को ऑनलाइन परामर्श से जोड़ते हैं, ताकि मरीज़ को दूर न जाना पड़े।">We bring local chemists on board as MedSetu pickup points and connect doctors for online consults, so patients don't have to travel far.</p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1z"/><path d="M15 9a4 4 0 0 1 0 6M18 6a8 8 0 0 1 0 12"/></svg></div>
+        <h3 data-hi="स्वास्थ्य जागरूकता">Health awareness</h3>
+        <p data-hi="हिंदी में स्थानीय अभियान, स्वास्थ्य शिविर और जागरूकता कार्यक्रम, जो लोगों को सही इलाज और असली दवाओं तक लाते हैं।">Local campaigns, health camps and awareness drives in Hindi that bring people to proper care and genuine medicines.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="medsetu" class="flag">
+  <div class="w grid">
+    <div>
+      <span class="eyebrow" data-hi="हमारा प्रमुख प्लेटफ़ॉर्म">Our flagship platform</span>
+      <div class="ms"><img src="assets/mark-light.png" alt=""><b>Med<i>Setu</i></b></div>
+      <h2 data-hi="तकनीक से जुड़ती स्वास्थ्य सेवा">Connecting Healthcare Through Technology</h2>
+      <p data-hi="MedSetu एक ऐप और वेबसाइट है जहाँ लोग दवाइयाँ मँगा सकते हैं, लैब टेस्ट बुक कर सकते हैं और डॉक्टर से परामर्श ले सकते हैं। दवाइयाँ घर पर या गाँव के पिकअप पॉइंट पर मिलती हैं। साझेदार केमिस्टों को भी MedSetu से थोक सप्लाई मिलती है।">MedSetu is an app and website where people order medicines, book lab tests and consult doctors, with delivery to the door or to a village pickup point. Partner chemists also get their wholesale supply through MedSetu.</p>
+      <div class="chips">
+        <span class="chip" data-hi="दवाइयाँ">Medicines</span><span class="chip" data-hi="लैब टेस्ट">Lab tests</span><span class="chip" data-hi="डॉक्टर परामर्श">Doctor consults</span><span class="chip" data-hi="केमिस्टों को थोक सप्लाई">Wholesale to chemists</span>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <a class="btn pri" href="medsetu/" data-hi="MedSetu वेबसाइट">MedSetu website</a>
+        <a class="btn ghost" href="medsetu/app/" data-hi="ऐप खोलें">Open the app</a>
+      </div>
+    </div>
+    <div class="roles">
+      <div class="role"><small data-hi="द्वारा संचालित">Powered by</small><b>Bezond Hied</b><span data-hi="दवा लाइसेंस, मार्केटिंग, और डॉक्टरों व फ़ार्मेसियों का नेटवर्क।">Medical licences, marketing, and the network of doctors and pharmacies.</span></div>
+      <div class="role"><small data-hi="संचालन">Operations</small><b>MedSetu</b><span data-hi="फ़ार्मासिस्ट, ऑर्डर, डिलीवरी, केमिस्ट सप्लाई और ग्राहक सेवा।">Pharmacists, orders, delivery, chemist supply and customer service.</span></div>
+      <div class="role"><small data-hi="तकनीकी साझेदार">Technology partner</small><b>Horizon</b><span data-hi="ऐप, एडमिन पैनल, नेटवर्क टूल और एनालिटिक्स बनाना और चलाना।">Builds and runs the app, admin panel, network tools and analytics.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="where">
+  <div class="w where">
+    <div>
+      <span class="eyebrow" data-hi="कार्यक्षेत्र">Where we work</span>
+      <h2 data-hi="पहले प्रयागराज, फिर पूरा उत्तर प्रदेश">Prayagraj first, then all of Uttar Pradesh</h2>
+      <p style="color:var(--mut)" data-hi="पहले साल हम प्रयागराज और आस-पास के छह ज़िलों पर ध्यान दे रहे हैं।">In the first year we focus on Prayagraj and six neighbouring districts.</p>
+      <div class="dist">
+        <span class="hq" data-hi="प्रयागराज">Prayagraj</span><span data-hi="वाराणसी">Varanasi</span><span data-hi="प्रतापगढ़">Pratapgarh</span><span data-hi="कौशाम्बी">Kaushambi</span><span data-hi="मिर्ज़ापुर">Mirzapur</span><span data-hi="जौनपुर">Jaunpur</span><span data-hi="फ़तेहपुर">Fatehpur</span>
+      </div>
+    </div>
+    <ol class="steps">
+      <li><b data-hi="साल 1">Year 1</b><span data-hi="प्रयागराज क्लस्टर: 7 ज़िले">Prayagraj cluster: 7 districts</span></li>
+      <li><b data-hi="साल 2">Year 2</b><span data-hi="बाक़ी उत्तर प्रदेश">Rest of Uttar Pradesh</span></li>
+      <li><b data-hi="साल 3">Year 3</b><span data-hi="बिहार, मध्य प्रदेश, राजस्थान">Bihar, Madhya Pradesh, Rajasthan</span></li>
+      <li><b data-hi="साल 4–5">Years 4–5</b><span data-hi="उत्तर और मध्य भारत के अन्य शहर">Other towns of north and central India</span></li>
+    </ol>
+  </div>
+</section>
+
+<section id="partner" class="soft">
+  <div class="w">
+    <div class="head">
+      <span class="eyebrow" data-hi="साझेदारी">Partner with us</span>
+      <h2 data-hi="नेटवर्क का हिस्सा बनें">Become part of the network</h2>
+      <p data-hi="हम उन लोगों के साथ काम करना चाहते हैं जो अपने इलाक़े में स्वास्थ्य सेवा बेहतर बनाना चाहते हैं।">We want to work with people who want better healthcare in their own area.</p>
+    </div>
+    <div class="join">
+      <div class="card">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10 12 4l9 6v10H3z"/><path d="M10 14h4M12 12v4"/></svg></div>
+        <h3 data-hi="केमिस्ट">Chemists</h3>
+        <p data-hi="भरोसेमंद थोक सप्लाई और उधार पाएँ, और MedSetu पिकअप पॉइंट बनकर हर स्थानीय ऑर्डर पर कमाएँ।">Get reliable wholesale supply with credit, and earn on every local order as a MedSetu pickup point.</p>
+        <a class="btn dark" href="medsetu/app/#partner" data-hi="केमिस्ट के रूप में जुड़ें">Join as a chemist</a>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M5 21v-1a7 7 0 0 1 14 0v1"/></svg></div>
+        <h3 data-hi="डॉक्टर">Doctors</h3>
+        <p data-hi="अपने क्लिनिक से ऑनलाइन मरीज़ देखें, आस-पास के गाँवों तक पहुँचें, और डिजिटल पर्चे सीधे फ़ार्मेसी तक भेजें।">Consult patients online from your clinic, reach nearby villages, and send digital prescriptions straight to the pharmacy.</p>
+        <a class="btn dark" href="medsetu/app/#partner" data-hi="डॉक्टर के रूप में जुड़ें">Join as a doctor</a>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg></div>
+        <h3 data-hi="कंपनियाँ और सप्लायर">Companies and suppliers</h3>
+        <p data-hi="दवा कंपनियाँ, स्टॉकिस्ट और डायग्नॉस्टिक लैब जो उत्तर प्रदेश के छोटे शहरों और गाँवों तक पहुँचना चाहते हैं।">Pharma companies, stockists and diagnostic labs that want to reach the smaller towns and villages of Uttar Pradesh.</p>
+        <a class="btn line" href="mailto:info@bezondheid.com?subject=Partnership%20with%20Bezond%20Hied" data-hi="ईमेल करें">Email us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="company">
+  <div class="w">
+    <div class="head">
+      <span class="eyebrow" data-hi="कंपनी विवरण">Company details</span>
+      <h2 data-hi="पंजीकृत जानकारी और संपर्क">Registered details and contact</h2>
+    </div>
+    <div class="co">
+      <table class="det">
+        <tr><th data-hi="कंपनी का नाम">Legal name</th><td>Bezond Hied Private Limited</td></tr>
+        <tr><th data-hi="कंपनी का प्रकार">Company type</th><td data-hi="शेयरों द्वारा सीमित प्राइवेट कंपनी">Private company limited by shares</td></tr>
+        <tr><th>CIN</th><td>U24290UP2020PTC126217</td></tr>
+        <tr><th data-hi="निगमन की तारीख़">Incorporated</th><td data-hi="27 जनवरी 2020, कंपनी अधिनियम, 2013 के तहत">27 January 2020, under the Companies Act, 2013</td></tr>
+        <tr><th>GSTIN</th><td data-hi="09AAICB8861B1ZK (उत्तर प्रदेश)">09AAICB8861B1ZK (Uttar Pradesh)</td></tr>
+        <tr><th data-hi="पंजीकृत कार्यालय">Registered office</th><td data-hi="109/11, जे.एल.एन. रोड, जॉर्ज टाउन, प्रयागराज (इलाहाबाद), उत्तर प्रदेश 211002">109/11, J.L.N. Road, George Town, Prayagraj (Allahabad), Uttar Pradesh 211002</td></tr>
+        <tr><th data-hi="निदेशक">Director</th><td data-hi="अभिषेक तिवारी">Abhishek Tiwari</td></tr>
+      </table>
+      <div class="contact">
+        <h3 data-hi="संपर्क करें">Get in touch</h3>
+        <p data-hi-html="ईमेल: <a href=&quot;mailto:info@bezondheid.com&quot;>info@bezondheid.com</a>">Email: <a href="mailto:info@bezondheid.com">info@bezondheid.com</a></p>
+        <p data-hi="फ़ोन: लॉन्च से पहले जोड़ा जाएगा">Phone: to be added before launch</p>
+        <p data-hi="पता: 109/11, जे.एल.एन. रोड, जॉर्ज टाउन, प्रयागराज, उत्तर प्रदेश 211002">Address: 109/11, J.L.N. Road, George Town, Prayagraj, Uttar Pradesh 211002</p>
+        <a class="btn dark" href="mailto:info@bezondheid.com" data-hi="ईमेल लिखें">Write to us</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="w">
+    <div class="fg">
+      <a class="brand" href="#top"><img src="assets/logo.svg" alt=""><span><b>Bezond Hied</b><small>Private Limited</small></span></a>
+      <nav aria-label="Footer">
+        <a href="#about" data-hi="परिचय">About</a>
+        <a href="#work" data-hi="हमारा काम">What we do</a>
+        <a href="medsetu/">MedSetu</a>
+        <a href="#partner" data-hi="साझेदारी">Partner with us</a>
+        <a href="#company" data-hi="संपर्क">Contact</a>
+      </nav>
+    </div>
+    <div class="legal" data-hi="© 2026 Bezond Hied Private Limited · CIN U24290UP2020PTC126217 · GSTIN 09AAICB8861B1ZK · पंजीकृत कार्यालय: 109/11, जे.एल.एन. रोड, जॉर्ज टाउन, प्रयागराज, उत्तर प्रदेश 211002। MedSetu, Bezond Hied द्वारा संचालित है, और Horizon इसका तकनीकी साझेदार है। ड्राफ़्ट वेबसाइट।">© 2026 Bezond Hied Private Limited · CIN U24290UP2020PTC126217 · GSTIN 09AAICB8861B1ZK · Registered office: 109/11, J.L.N. Road, George Town, Prayagraj, Uttar Pradesh 211002. MedSetu is powered by Bezond Hied, in technology partnership with Horizon. Draft website.</div>
+  </div>
+</footer>
+
+<script>
+{
+  const els=[...document.querySelectorAll('[data-hi],[data-hi-html]')];
+  els.forEach(e=>{e.dataset.en=e.dataset.hiHtml!=null?e.innerHTML:e.textContent});
+  const btn=document.getElementById('lang');
+  let lang='en';try{lang=localStorage.getItem('medsetu_site_lang')||'en'}catch(x){}
+  function apply(){
+    document.documentElement.lang=lang==='hi'?'hi':'en-IN';
+    els.forEach(e=>{if(e.dataset.hiHtml!=null)e.innerHTML=lang==='hi'?e.dataset.hiHtml:e.dataset.en;else e.textContent=lang==='hi'?e.dataset.hi:e.dataset.en});
+    btn.textContent=lang==='hi'?'English':'हिंदी';
+    document.title=lang==='hi'?'Bezond Hied Private Limited | प्रयागराज':'Bezond Hied Private Limited';
+  }
+  btn.addEventListener('click',()=>{lang=lang==='hi'?'en':'hi';try{localStorage.setItem('medsetu_site_lang',lang)}catch(x){}apply()});
+  apply();
+}
+</script>
+</body>
+</html>
